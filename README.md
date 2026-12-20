@@ -7,7 +7,6 @@ Working boot partition files to run [dArkOSen-R36S](https://github.com/djparentx
 - `boot.ini` — U-Boot boot configuration for the BattleXP G350
 - `rk3326-g350-linux.dtb` — Main Linux DTB (90,306 bytes, `rockchip,rk3326-odroidgo3-linux`, model `BatleXP G-G-G-G350!`)
 - `rg351mp-uboot.dtb` — U-Boot DTB required by dArkOSen U-Boot (59,606 bytes, `rockchip,rk3326-g350-linux`)
-- `rk3326-g350-host.dtb` — Optional USB host-mode DTB variant (90,306 bytes)
 
 ## Changes vs. Standard dArkOSen Boot Partition
 
